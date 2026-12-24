@@ -143,6 +143,7 @@ Docs: [Quickstart](https://docs.langchain.com/oss/python/langchain/quickstart) Â
 |---|---|
 | `API key not found` | Check `.env` name is exact, and `load_dotenv()` runs **before** the model |
 | `ModuleNotFoundError` | `uv add that-package`, run with `uv run` (not plain `python`) |
+| `No module named 'tavily'` | Run `uv add tavily-python` for `from tavily import TavilyClient` |
 | Wrong Python | Check `.python-version` says `3.12` then `uv sync` |
 | `404 model not found` | Model name is wrong/old. Check the provider's model list |
 | `429` / quota | Too many requests or no credit. Wait or check billing |
