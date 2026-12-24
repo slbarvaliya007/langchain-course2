@@ -146,6 +146,8 @@ Docs: [Quickstart](https://docs.langchain.com/oss/python/langchain/quickstart) Â
 | Wrong Python | Check `.python-version` says `3.12` then `uv sync` |
 | `404 model not found` | Model name is wrong/old. Check the provider's model list |
 | `429` / quota | Too many requests or no credit. Wait or check billing |
+| `503 UNAVAILABLE` | Google's model is busy. Wait and run the command again; the app already retries |
+| Temperature ignored | Some models use fixed settings. Remove `temperature` to avoid the warning |
 
 ---
 
